@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: BookSaleManageSystem142
+  datasource:
+    url: jdbc:mysql://localhost:3306/bookstoredb142
+    username: root
+    password: Sch050304
+    driver-class-name: com.mysql.cj.jdbc.Driver
